@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "pagination": {
-    "count": 15,
+    "count": 16,
     "is_count_exact": true,
     "page": 1,
     "pages": 1,
@@ -181,6 +181,38 @@
       "office_full": "House",
       "party": "UN",
       "party_full": "UNAFFILIATED",
+      "state": "FL"
+    },
+    {
+      "active_through": 2026,
+      "candidate_id": "H8FL22103",
+      "candidate_inactive": false,
+      "candidate_status": "N",
+      "cycles": [
+        2026
+      ],
+      "district": "20",
+      "district_number": 20,
+      "election_districts": [
+        "20"
+      ],
+      "election_years": [
+        2026
+      ],
+      "federal_funds_flag": false,
+      "first_file_date": "2026-09-01",
+      "has_raised_funds": false,
+      "inactive_election_years": null,
+      "incumbent_challenge": null,
+      "incumbent_challenge_full": null,
+      "last_f2_date": "2026-12-03",
+      "last_file_date": "2026-12-03",
+      "load_date": "2026-12-03T20:59:33",
+      "name": "GALASSO, WAYNE HENRY",
+      "office": "H",
+      "office_full": "House",
+      "party": "REP",
+      "party_full": "REPUBLICAN PARTY",
       "state": "FL"
     },
     {
