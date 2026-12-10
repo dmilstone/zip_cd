@@ -63,8 +63,8 @@
       "inactive_election_years": null,
       "incumbent_challenge": "I",
       "incumbent_challenge_full": "Incumbent",
-      "last_f2_date": "2026-04-06",
-      "last_file_date": "2026-04-06",
+      "last_f2_date": "2026-12-08",
+      "last_file_date": "2026-12-08",
       "load_date": "2026-04-06T21:14:27",
       "name": "COSTA, JIM",
       "office": "H",
@@ -114,7 +114,7 @@
     },
     {
       "active_through": 2026,
-      "candidate_id": "H6CA21259",
+      "candidate_id": "H6CA21242",
       "candidate_inactive": false,
       "candidate_status": "N",
       "cycles": [
@@ -146,7 +146,7 @@
     },
     {
       "active_through": 2026,
-      "candidate_id": "H6CA21242",
+      "candidate_id": "H6CA21259",
       "candidate_inactive": false,
       "candidate_status": "N",
       "cycles": [
