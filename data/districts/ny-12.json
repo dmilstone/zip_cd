@@ -735,7 +735,7 @@
     },
     {
       "active_through": 2026,
-      "candidate_id": "H6NY12453",
+      "candidate_id": "H6NY12438",
       "candidate_inactive": false,
       "candidate_status": "N",
       "cycles": [
@@ -750,46 +750,14 @@
         2026
       ],
       "federal_funds_flag": false,
-      "first_file_date": "2026-10-28",
+      "first_file_date": "2026-10-23",
       "has_raised_funds": false,
       "inactive_election_years": null,
-      "incumbent_challenge": null,
-      "incumbent_challenge_full": null,
-      "last_f2_date": "2026-10-28",
-      "last_file_date": "2026-10-28",
-      "load_date": "2026-10-29T21:01:04",
-      "name": "SOLOMON, GAVIN",
-      "office": "H",
-      "office_full": "House",
-      "party": "W",
-      "party_full": "WRITE-IN",
-      "state": "NY"
-    },
-    {
-      "active_through": 2026,
-      "candidate_id": "H6NY12446",
-      "candidate_inactive": false,
-      "candidate_status": "N",
-      "cycles": [
-        2026
-      ],
-      "district": "12",
-      "district_number": 12,
-      "election_districts": [
-        "12"
-      ],
-      "election_years": [
-        2026
-      ],
-      "federal_funds_flag": false,
-      "first_file_date": "2026-10-24",
-      "has_raised_funds": false,
-      "inactive_election_years": null,
-      "incumbent_challenge": null,
-      "incumbent_challenge_full": null,
-      "last_f2_date": "2026-10-24",
-      "last_file_date": "2026-10-24",
-      "load_date": "2026-10-24T20:58:42",
+      "incumbent_challenge": "C",
+      "incumbent_challenge_full": "Challenger",
+      "last_f2_date": "2026-10-23",
+      "last_file_date": "2026-10-23",
+      "load_date": "2026-12-14T20:56:10",
       "name": "SOLOMON, GAVIN",
       "office": "H",
       "office_full": "House",
@@ -817,11 +785,11 @@
       "first_file_date": "2026-10-20",
       "has_raised_funds": false,
       "inactive_election_years": null,
-      "incumbent_challenge": null,
-      "incumbent_challenge_full": null,
+      "incumbent_challenge": "C",
+      "incumbent_challenge_full": "Challenger",
       "last_f2_date": "2026-10-20",
       "last_file_date": "2026-10-20",
-      "load_date": "2026-10-20T21:01:19",
+      "load_date": "2026-12-14T20:56:10",
       "name": "SOLOMON, GAVIN",
       "office": "H",
       "office_full": "House",
@@ -831,7 +799,7 @@
     },
     {
       "active_through": 2026,
-      "candidate_id": "H6NY12438",
+      "candidate_id": "H6NY12446",
       "candidate_inactive": false,
       "candidate_status": "N",
       "cycles": [
@@ -846,14 +814,14 @@
         2026
       ],
       "federal_funds_flag": false,
-      "first_file_date": "2026-10-23",
+      "first_file_date": "2026-10-24",
       "has_raised_funds": false,
       "inactive_election_years": null,
-      "incumbent_challenge": null,
-      "incumbent_challenge_full": null,
-      "last_f2_date": "2026-10-23",
-      "last_file_date": "2026-10-23",
-      "load_date": "2026-10-23T20:59:05",
+      "incumbent_challenge": "C",
+      "incumbent_challenge_full": "Challenger",
+      "last_f2_date": "2026-10-24",
+      "last_file_date": "2026-10-24",
+      "load_date": "2026-12-14T20:56:10",
       "name": "SOLOMON, GAVIN",
       "office": "H",
       "office_full": "House",
@@ -891,6 +859,38 @@
       "office_full": "House",
       "party": "REP",
       "party_full": "REPUBLICAN PARTY",
+      "state": "NY"
+    },
+    {
+      "active_through": 2026,
+      "candidate_id": "H6NY12453",
+      "candidate_inactive": false,
+      "candidate_status": "N",
+      "cycles": [
+        2026
+      ],
+      "district": "12",
+      "district_number": 12,
+      "election_districts": [
+        "12"
+      ],
+      "election_years": [
+        2026
+      ],
+      "federal_funds_flag": false,
+      "first_file_date": "2026-10-28",
+      "has_raised_funds": false,
+      "inactive_election_years": null,
+      "incumbent_challenge": "C",
+      "incumbent_challenge_full": "Challenger",
+      "last_f2_date": "2026-10-28",
+      "last_file_date": "2026-10-28",
+      "load_date": "2026-12-14T20:56:10",
+      "name": "SOLOMON, GAVIN",
+      "office": "H",
+      "office_full": "House",
+      "party": "W",
+      "party_full": "WRITE-IN",
       "state": "NY"
     },
     {
