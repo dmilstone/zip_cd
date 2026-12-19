@@ -75,7 +75,7 @@
     },
     {
       "active_through": 2026,
-      "candidate_id": "H6SC02159",
+      "candidate_id": "H6SC02167",
       "candidate_inactive": false,
       "candidate_status": "C",
       "cycles": [
@@ -107,7 +107,7 @@
     },
     {
       "active_through": 2026,
-      "candidate_id": "H6SC02167",
+      "candidate_id": "H6SC02159",
       "candidate_inactive": false,
       "candidate_status": "C",
       "cycles": [
@@ -229,8 +229,8 @@
       "inactive_election_years": null,
       "incumbent_challenge": "C",
       "incumbent_challenge_full": "Challenger",
-      "last_f2_date": "2025-05-10",
-      "last_file_date": "2025-05-10",
+      "last_f2_date": "2026-12-17",
+      "last_file_date": "2026-12-17",
       "load_date": "2025-06-09T20:59:02",
       "name": "ROBINSON, ROGER DAVID JR",
       "office": "H",
