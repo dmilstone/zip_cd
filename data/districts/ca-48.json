@@ -1,7 +1,7 @@
 {
   "api_version": "1.0",
   "pagination": {
-    "count": 24,
+    "count": 25,
     "is_count_exact": true,
     "page": 1,
     "pages": 1,
@@ -178,7 +178,7 @@
     },
     {
       "active_through": 2026,
-      "candidate_id": "H6CA48294",
+      "candidate_id": "H6CA48302",
       "candidate_inactive": false,
       "candidate_status": "N",
       "cycles": [
@@ -210,7 +210,7 @@
     },
     {
       "active_through": 2026,
-      "candidate_id": "H6CA48302",
+      "candidate_id": "H6CA48294",
       "candidate_inactive": false,
       "candidate_status": "N",
       "cycles": [
@@ -536,6 +536,38 @@
       "office_full": "House",
       "party": "DEM",
       "party_full": "DEMOCRATIC PARTY",
+      "state": "CA"
+    },
+    {
+      "active_through": 2026,
+      "candidate_id": "H6CA48435",
+      "candidate_inactive": false,
+      "candidate_status": "N",
+      "cycles": [
+        2026
+      ],
+      "district": "48",
+      "district_number": 48,
+      "election_districts": [
+        "48"
+      ],
+      "election_years": [
+        2026
+      ],
+      "federal_funds_flag": false,
+      "first_file_date": "2026-12-21",
+      "has_raised_funds": false,
+      "inactive_election_years": null,
+      "incumbent_challenge": null,
+      "incumbent_challenge_full": null,
+      "last_f2_date": "2026-12-21",
+      "last_file_date": "2026-12-21",
+      "load_date": "2026-12-21T20:58:48",
+      "name": "O'NEIL, KEVIN PATRICK",
+      "office": "H",
+      "office_full": "House",
+      "party": "REP",
+      "party_full": "REPUBLICAN PARTY",
       "state": "CA"
     },
     {
